@@ -17,6 +17,7 @@ sass:
 plugins:
   - jekyll-toc  
   - jekyll-seo-tag
+  - jekyll-sitemap
 postcss:
   cache: false
   minify: true
@@ -34,3 +35,8 @@ exclude:
 keep_files:
   - assets/css/tailwind.css
   - assets/css/tailwind.css.map
+
+tag_page_layout: tag_page
+tag_page_dir: tag
+tag_permalink_style: pretty
+permalink: /:slug.html
