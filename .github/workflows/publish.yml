@@ -35,7 +35,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup ImageMagick
-        uses: mfinelli/setup-imagemagick@v8.0.0
+        #uses: mfinelli/setup-imagemagick@v8.0.0 # currently has a bug relating to name changes
+        uses: mfinelli/setup-imagemagick@refs/pull/575/head
 
       - name: Install libvips
         run: |
