@@ -10,7 +10,7 @@ links:
   - link: https://youtu.be/6Ft5IWAB9uI
     name: YouTube
     icon: youtube
-image: /assets/images/jazzette.jpg
+image: /assets/images/badgerbeam.jpg
 
 #files: 
 #  - link: https://github.com/TemuWolverine/LouderESP32_Case_And_Firmware/blob/main/LouderESP32%20Case.f3z
